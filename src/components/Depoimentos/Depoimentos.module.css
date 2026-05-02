@@ -1,0 +1,99 @@
+.depoimentos {
+  padding: var(--espaco-secao) 0;
+}
+
+.conteudo {
+  position: relative;
+  z-index: 1;
+}
+
+.cabecalhoSecao {
+  text-align: center;
+  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--claro);
+}
+
+.placeholder {
+  max-width: 700px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.placeholderIcone {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.placeholderTexto {
+  color: rgba(253, 253, 253, 0.55);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 40px;
+}
+
+.cardsPreview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  opacity: 0.35;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.cardPreview {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--borda-radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardPreviewAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+}
+
+.cardPreviewLinhas {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linha {
+  height: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.ctaTexto {
+  color: rgba(253,253,253,0.55);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .cardsPreview {
+    grid-template-columns: 1fr;
+  }
+}

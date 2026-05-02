@@ -1,0 +1,177 @@
+.servicos {
+  position: relative;
+  padding: var(--espaco-secao) 0;
+  overflow: hidden;
+}
+
+.fundo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.gradiente {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 100%, rgba(28, 152, 247, 0.048) 0%, transparent 70%);
+}
+
+.conteudo {
+  position: relative;
+  z-index: 1;
+}
+
+.cabecalhoSecao {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--claro);
+  margin-bottom: 16px;
+}
+
+.subtitulo {
+  color: rgba(253, 253, 253, 0.55);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  padding: 32px 24px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--borda-radius-grande);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: var(--transicao);
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gradiente-marca);
+  opacity: 0;
+  transition: var(--transicao);
+}
+
+.card:hover {
+  border-color: rgba(28, 153, 247, 0.2);
+  transform: translateY(-6px);
+  background: rgba(28, 153, 247, 0.04);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.cardDestaque {
+  background: rgba(28, 153, 247, 0.06);
+  border-color: rgba(28, 153, 247, 0.25);
+}
+
+.cardDestaque::before {
+  opacity: 1;
+}
+
+.labelDestaque {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--azul);
+  background: rgba(28, 153, 247, 0.12);
+  border: 1px solid rgba(28, 153, 247, 0.25);
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+.cardIcone {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.cardTitulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--claro);
+}
+
+.cardDesc {
+  font-size: 0.88rem;
+  color: rgba(253, 253, 253, 0.6);
+  line-height: 1.75;
+  flex: 1;
+}
+
+.cardIdeal {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.idealLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--azul);
+}
+
+.idealTexto {
+  font-size: 0.82rem;
+  color: rgba(253, 253, 253, 0.45);
+  line-height: 1.5;
+}
+
+.rodapeSecao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 52px;
+  flex-wrap: wrap;
+}
+
+.rodapeTexto {
+  color: rgba(253, 253, 253, 0.6);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1100px) {
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}

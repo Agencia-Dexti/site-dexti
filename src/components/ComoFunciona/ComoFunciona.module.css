@@ -1,0 +1,165 @@
+.como {
+  position: relative;
+  padding: var(--espaco-secao) 0;
+  overflow: hidden;
+}
+
+.fundo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.gradiente {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 100%, rgba(28, 152, 247, 0.048) 0%, transparent 70%);
+}
+
+.orbe1 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(5, 126, 219, 0.027), transparent 70%);
+  top: 0;
+  left: -100px;
+  filter: blur(60px);
+  border-radius: 50%;
+}
+
+.orbe2 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(124, 32, 230, 0.041), transparent 70%);
+  bottom: 0;
+  right: -100px;
+  filter: blur(60px);
+  border-radius: 50%;
+}
+
+.conteudo {
+  position: relative;
+  z-index: 1;
+}
+
+.cabecalhoSecao {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--claro);
+  margin-bottom: 16px;
+}
+
+.subtitulo {
+  color: rgba(253, 253, 253, 0.55);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.passos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+.passo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.passoCabecalho {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.passoNumero {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fonte-titulo);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--claro);
+  flex-shrink: 0;
+  margin: 0 auto;
+  position: relative;
+  border: 1px solid var(--azul);
+  z-index: 1;
+  box-shadow: 0 0 12px rgba(28, 153, 247, 0.3);
+}
+
+.passoConector {
+  position: absolute;
+  left: calc(50% + 26px);
+  width: calc(100% - 52px);
+  height: 2px;
+  background: linear-gradient(90deg, rgba(28,153,247,0.5), rgba(125,32,230,0.3));
+  top: 25px;
+}
+
+.passo {
+  position: relative;
+}
+
+.passoIcone {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.passoTitulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--claro);
+  margin-bottom: 10px;
+}
+
+.passoDesc {
+  font-size: 0.88rem;
+  color: rgba(253, 253, 253, 0.55);
+  line-height: 1.7;
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+@media (max-width: 900px) {
+  .passos {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .passoConector {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .passos {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

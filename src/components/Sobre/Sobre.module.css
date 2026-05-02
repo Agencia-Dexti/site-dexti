@@ -1,0 +1,124 @@
+.sobre {
+  position: relative;
+  padding: var(--espaco-secao) 0;
+  overflow: hidden;
+}
+ 
+.fundo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.gradiente {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 100%, rgba(28, 152, 247, 0.048) 0%, transparent 70%);
+}
+ 
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+ 
+.colTexto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+ 
+.titulo {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--claro);
+  line-height: 1.15;
+  margin-bottom: 28px;
+}
+ 
+.textos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+ 
+.textos p {
+  font-size: 1rem;
+  color: rgba(253, 253, 253, 0.65);
+  line-height: 1.8;
+}
+ 
+.textos strong {
+  color: var(--claro);
+  font-weight: 700;
+}
+ 
+.colDiferenciais {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+ 
+.cardDiferencial {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--borda-radius);
+  transition: var(--transicao);
+}
+ 
+.cardDiferencial:hover {
+  background: rgba(28, 153, 247, 0.05);
+  border-color: rgba(28, 153, 247, 0.2);
+  transform: translateX(6px);
+}
+ 
+.iconeWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(28, 153, 247, 0.06);
+  border: 1px solid rgba(28, 153, 247, 0.25);
+  transition: var(--transicao);
+}
+ 
+.cardDiferencial:hover .iconeWrapper {
+  background: rgba(28, 153, 247, 0.1);
+  border-color: rgba(28, 153, 247, 0.45);
+  box-shadow: 0 0 16px rgba(28, 153, 247, 0.15);
+}
+ 
+.cardTitulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  color: var(--claro);
+  margin-bottom: 4px;
+}
+ 
+.cardDesc {
+  font-size: 0.88rem;
+  color: rgba(253, 253, 253, 0.55);
+  line-height: 1.6;
+}
+ 
+@media (max-width: 900px) {
+  .conteudo {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}

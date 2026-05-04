@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Dexti — Sites profissionais e automações inteligentes para PMEs</title>
+        <title>Dexti — Sites e Automações</title>
         <meta
           name="description"
           content="A Dexti cria sites profissionais e automações inteligentes para pequenas e médias empresas. Entrega em até 15 dias. Fale com a gente!"

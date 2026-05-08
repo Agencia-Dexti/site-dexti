@@ -92,7 +92,7 @@ export default function CTAFinal() {
 
           <a
             ref={btnRef}
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className={`btn-primario ${estilos.ctaPrincipal} reveal reveal-delay-4`}

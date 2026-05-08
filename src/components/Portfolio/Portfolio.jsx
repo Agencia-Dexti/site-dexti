@@ -96,7 +96,7 @@ export default function Portfolio() {
         <div ref={rodapeRef} className={`${estilos.rodape} reveal reveal-delay-2`}>
           <p className={estilos.rodapeTexto}>Portfólio em crescimento — novos projetos em breve.</p>
           <a
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primario"

@@ -87,7 +87,7 @@ export default function Servicos() {
         <div ref={rodapeRef} className={`${estilos.rodapeSecao} reveal reveal-delay-2`}>
           <p className={estilos.rodapeTexto}>Não sabe qual é o ideal para você?</p>
           <a
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primario"

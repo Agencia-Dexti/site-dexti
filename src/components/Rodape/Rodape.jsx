@@ -34,7 +34,7 @@ export default function Rodape() {
               </svg>
             </a>*/}
             <a
-              href="https://wa.me/5511911131221"
+              href="https://wa.me/5511991648369"
               target="_blank"
               rel="noopener noreferrer"
               className={estilos.redeSocial}
@@ -62,15 +62,15 @@ export default function Rodape() {
           <h4 className={estilos.colTitulo}>Contato</h4>
           <div className={estilos.contatos}>
             <a
-              href="https://wa.me/5511911131221"
+              href="https://wa.me/5511991648369"
               target="_blank"
               rel="noopener noreferrer"
               className={estilos.contatoItem}
             >
-              11 91113-1221
+              11 99164-8369
             </a>
-            <a href="mailto:contato@dexti.com.br" className={estilos.contatoItem}>
-              contato@dexti.com.br
+            <a href="mailto:ag.dexti@gmail.com" className={estilos.contatoItem}>
+              ag.dexti@gmail.com
             </a>
           </div>
           {/*<a

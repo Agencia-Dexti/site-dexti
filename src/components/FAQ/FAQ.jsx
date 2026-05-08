@@ -70,7 +70,7 @@ export default function FAQ() {
         <div ref={ctaRef} className={`${estilos.cta} reveal reveal-delay-2`}>
           <p className={estilos.ctaTexto}>Ainda tem dúvidas?</p>
           <a
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primario"

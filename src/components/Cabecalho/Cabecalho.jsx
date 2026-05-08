@@ -38,7 +38,7 @@ export default function Cabecalho() {
             </a>
           ))}
           <a
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className={`btn-primario ${estilos.btnCabecalho}`}

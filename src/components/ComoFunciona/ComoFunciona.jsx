@@ -74,7 +74,7 @@ export default function ComoFunciona() {
 
         <div ref={ctaRef} className={`${estilos.cta} reveal reveal-delay-2`}>
           <a
-            href="https://wa.me/5511911131221"
+            href="https://wa.me/5511991648369"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primario"

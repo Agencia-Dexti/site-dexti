@@ -17,18 +17,18 @@ function WhatsAppIcon({ size = 22, color = '#1C99F7' }) {
 
 const canais = [
   {
-    href: 'https://wa.me/5511911131221',
+    href: 'https://wa.me/5511991648369',
     externo: true,
     Icone: WhatsAppIcon,
     titulo: 'WhatsApp',
     desc: 'Resposta em minutos. Prefere agilidade? É por aqui.',
   },
   {
-    href: 'mailto:contato@dexti.com.br',
+    href: 'mailto:ag.dexti@gmail.com',
     externo: false,
     Icone: Mail,
     titulo: 'E-mail',
-    desc: 'contato@dexti.com.br — retorno em até 1 dia útil.',
+    desc: 'ag.dexti@gmail.com — retorno em até 1 dia útil.',
   },
 ];
 

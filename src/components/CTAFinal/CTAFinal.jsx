@@ -97,7 +97,7 @@ export default function CTAFinal() {
             rel="noopener noreferrer"
             className={`btn-primario ${estilos.ctaPrincipal} reveal reveal-delay-4`}
           >
-            Quero meu site agora
+            Quero meu projeto agora
           </a>
 
           <p ref={rodapeRef} className={`${estilos.rodape} reveal reveal-delay-5`}>

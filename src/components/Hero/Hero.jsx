@@ -202,7 +202,7 @@ export default function Hero() {
             rel="noopener noreferrer"
             className={`btn-primario ${estilos.ctaPrincipal}`}
           >
-            Quero meu site
+            Quero meu projeto
           </a>
           <a href="#portfolio" className={`btn-secundario ${estilos.ctaSecundario}`}>
             Ver nossos projetos →

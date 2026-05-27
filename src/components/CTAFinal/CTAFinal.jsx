@@ -17,7 +17,7 @@ function WhatsAppIcon({ size = 22, color = '#1C99F7' }) {
 
 const canais = [
   {
-    href: 'https://wa.me/5511991648369',
+    href: 'https://wa.me/5511991648369?text=Olá!%20Tenho%20interesse%20em%20um%20projeto%20para%20o%20meu%20negócio.%20Pode%20me%20passar%20mais%20informações%3F',
     externo: true,
     Icone: WhatsAppIcon,
     titulo: 'WhatsApp',
@@ -92,7 +92,7 @@ export default function CTAFinal() {
 
           <a
             ref={btnRef}
-            href="https://wa.me/5511991648369"
+            href="https://wa.me/5511991648369?text=Olá!%20Tenho%20interesse%20em%20um%20projeto%20para%20o%20meu%20negócio.%20Pode%20me%20passar%20mais%20informações%3F"
             target="_blank"
             rel="noopener noreferrer"
             className={`btn-primario ${estilos.ctaPrincipal} reveal reveal-delay-4`}

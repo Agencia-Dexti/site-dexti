@@ -38,7 +38,7 @@ export default function Depoimentos() {
         <div className={estilos.cta}>
           <p className={estilos.ctaTexto}>Quer ser o próximo?</p>
           <a
-            href="https://wa.me/5511999999999"
+            href="https://wa.me/5511991648369?text=Olá!%20Tenho%20interesse%20em%20um%20projeto%20para%20o%20meu%20negócio.%20Pode%20me%20passar%20mais%20informações%3F"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primario"
